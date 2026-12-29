@@ -1,13 +1,13 @@
 {
-  "build": 24,
+  "build": 25,
   "channel": "beta",
-  "notes": "الجديد:\n- باب مع ثابت صار سطر واحد بالفاتورة والعقد كمان.\n- زر 3D ما عاد يعلّق البرنامج.\n- إشعار التحديث بيطلع فوق أي شاشة، ومعه زر بياخدك للتحديث.\n- صفحة الاشتراك بتعرض شو بتكسب بالاشتراك.\nمن 1.0.13:\n- الباب والجرار بينرسموا متل الشباك: اكبس على أي رقم وغيّره.\n- القياسات أوضح، والألوان والبلور بالصورة.\nمهم: إذا عندكم موبايل عليه البرنامج، حدّثوه بنفس اليوم.",
+  "notes": "الجديد:\n- حشوات جاهزة للباب: 6 رسمات، كبسة وحدة بتعبّي الباب، ولكل وحدة سعرها.\n- «ضيف حاجب» صار للباب كمان، متل الشباك.\n- الوردة والزخرفة صاروا ينحطوا فوق الحشوة واللمبري، بالباب والشباك.\n- زر «قلب» بالباب: البلور بيصير حشوة والحشوة بلور، والزينة بتضل.\n- ألوان ENDERPEN بالعربي.\n- باب مع ثابت صار سطر واحد بالفاتورة والعقد.\n- زر 3D ما عاد يعلّق البرنامج.\nمهم: إذا عندكم أكتر من جهاز أو موبايل، حدّثوهن كلهن بنفس اليوم.",
   "product": "pvc-diamond",
-  "published": "2026-12-29T17:29:01.175254Z",
+  "published": "2026-12-29T22:32:23.710634Z",
   "schema": 1,
-  "sha256": "e3f08314215a1436b9e1aa3d6b303ce777a1b4b8f04324ea390260c2b91f5266",
-  "size": 45479668,
-  "url": "https://raw.githubusercontent.com/eymenelneccar/pvc-diamond-releases/v1.0.14/pvc-diamond-1.0.14-build24-armeabi-v7a.apk",
-  "version": "1.0.14",
-  "signature": "clC0JsxbAcNCEGwnEXYX4u/5UbNajxbuMqClUYFqDKaOJ4LJxDRr7pwe+1DyxjJPKq/hM2VLroOJn6/JMTahCw=="
+  "sha256": "094720781bf3e61be00c183ca392e21dd8f404a3de7b8c8b25d49f97a5743d2c",
+  "size": 45610740,
+  "url": "https://raw.githubusercontent.com/eymenelneccar/pvc-diamond-releases/v1.0.15/pvc-diamond-1.0.15-build25-armeabi-v7a.apk",
+  "version": "1.0.15",
+  "signature": "ZxCAdih0blXqd/75JB47Vnugtxz7TRyUbPtSww/7QKA4+F+yN7V2cAkyrFIvzcOT+mbdqjlkvX1RUJO/Zd9yDw=="
 }
