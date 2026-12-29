@@ -1,0 +1,13 @@
+{
+  "build": 23,
+  "channel": "beta",
+  "notes": "الجديد:\n- الباب والجرار بينرسموا متل الشباك: اكبس على أي رقم وغيّره.\n- باب مع ثابت أو شباك جنبه صار بند واحد بسعر واحد.\n- حديد الجرار والقوس بيدخلوا بالقص والسعر.\n- القياسات أوضح، والألوان والبلور بالصورة.\n- «قصّيت وطلع صح» بيشيل التحذير.\nمهم: إذا عندكم موبايل عليه البرنامج، حدّثوه بنفس اليوم.",
+  "product": "pvc-diamond",
+  "published": "2026-12-29T14:41:53.365212Z",
+  "schema": 1,
+  "sha256": "f41b0d41c27257a4efd426670a0c321e9352e84d2628bba0315d19039f5af240",
+  "size": 23792501,
+  "url": "https://raw.githubusercontent.com/eymenelneccar/pvc-diamond-releases/v1.0.13/pvc-diamond-1.0.13-build23-setup.exe",
+  "version": "1.0.13",
+  "signature": "TmzVWPhd9wkk25Y0eZHz73qZ2dPOC4E3c4mXE98gq90kbZQGWXsTmbfOFdPzisazj8rvbksOe0UOlbB0Oqq9Aw=="
+}
