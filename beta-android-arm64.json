@@ -1,13 +1,13 @@
 {
-  "build": 23,
+  "build": 24,
   "channel": "beta",
-  "notes": "الجديد:\n- الباب والجرار بينرسموا متل الشباك: اكبس على أي رقم وغيّره.\n- باب مع ثابت أو شباك جنبه صار بند واحد بسعر واحد.\n- حديد الجرار والقوس بيدخلوا بالقص والسعر.\n- القياسات أوضح، والألوان والبلور بالصورة.\n- «قصّيت وطلع صح» بيشيل التحذير.\nمهم: إذا عندكم موبايل عليه البرنامج، حدّثوه بنفس اليوم.",
+  "notes": "الجديد:\n- باب مع ثابت صار سطر واحد بالفاتورة والعقد كمان.\n- زر 3D ما عاد يعلّق البرنامج.\n- إشعار التحديث بيطلع فوق أي شاشة، ومعه زر بياخدك للتحديث.\n- صفحة الاشتراك بتعرض شو بتكسب بالاشتراك.\nمن 1.0.13:\n- الباب والجرار بينرسموا متل الشباك: اكبس على أي رقم وغيّره.\n- القياسات أوضح، والألوان والبلور بالصورة.\nمهم: إذا عندكم موبايل عليه البرنامج، حدّثوه بنفس اليوم.",
   "product": "pvc-diamond",
-  "published": "2026-12-29T14:41:55.727360Z",
+  "published": "2026-12-29T17:28:58.773514Z",
   "schema": 1,
-  "sha256": "036fdad743483ed907f36b4e86c497b2839cd2959f15bb210e1aadc0ebeea0c0",
-  "size": 46423338,
-  "url": "https://raw.githubusercontent.com/eymenelneccar/pvc-diamond-releases/v1.0.13/pvc-diamond-1.0.13-build23-arm64-v8a.apk",
-  "version": "1.0.13",
-  "signature": "gK3r36Li8V3DYIlgDkZUxcH4a6OZgwWGojPSiEWfixlI1wIIDvJ1WAgoMjG6HqdNAzAieJsOGQ3jT0kLpagAAQ=="
+  "sha256": "3efd8d3d6cad98e8fbe9c888d0f0593813dcbcd94f2affafb8584e192d498a3f",
+  "size": 46400676,
+  "url": "https://raw.githubusercontent.com/eymenelneccar/pvc-diamond-releases/v1.0.14/pvc-diamond-1.0.14-build24-arm64-v8a.apk",
+  "version": "1.0.14",
+  "signature": "LKAUNN5MVvYgBUq1UFogCmx2R85b6QjlrinwvZZD81s9n7cyW5dJ/EvNtxS96itWl37kKoVUpCU/iZiZhZ1bCw=="
 }
