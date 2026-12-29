@@ -1,2 +1,3 @@
-# pvc-diamond-releases
-PVC DIAMOND installers and update files
+# PVC DIAMOND
+
+ملفات تنصيب وتحديث برنامج PVC DIAMOND. البرنامج بيتحدّث منها لحاله.

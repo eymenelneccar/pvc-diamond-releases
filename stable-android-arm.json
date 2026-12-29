@@ -1,0 +1,13 @@
+{
+  "build": 23,
+  "channel": "stable",
+  "notes": "الجديد:\n- الباب والجرار بينرسموا متل الشباك: اكبس على أي رقم وغيّره.\n- باب مع ثابت أو شباك جنبه صار بند واحد بسعر واحد.\n- حديد الجرار والقوس بيدخلوا بالقص والسعر.\n- القياسات أوضح، والألوان والبلور بالصورة.\n- «قصّيت وطلع صح» بيشيل التحذير.\nمهم: إذا عندكم موبايل عليه البرنامج، حدّثوه بنفس اليوم.",
+  "product": "pvc-diamond",
+  "published": "2026-12-29T14:42:04.646506Z",
+  "schema": 1,
+  "sha256": "0351dc79fc0dcd115d7bb96b2010748d7550a4c15fb9a197b2a07140eca1b90b",
+  "size": 45469562,
+  "url": "https://raw.githubusercontent.com/eymenelneccar/pvc-diamond-releases/v1.0.13/pvc-diamond-1.0.13-build23-armeabi-v7a.apk",
+  "version": "1.0.13",
+  "signature": "QBTnUQ2eyBX5vFN+Wu4mUXO4H7oBUhCVr78RL6Ei6UquvlwN/gxNYS5b0J/rWH4EivsHdmOgb9MSkvUztsUNAA=="
+}
