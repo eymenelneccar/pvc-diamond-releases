@@ -1,0 +1,23 @@
+# The watcher outside the server, for when the whole machine is off. Goes in
+# .github/workflows/ of the PUBLIC releases repository (its minutes are free).
+# No secrets: when the server does not answer, the run fails and GitHub emails
+# the repository's owner. GitHub may start it some minutes late.
+name: Server
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+permissions: {}
+jobs:
+  answers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: The server answers
+        run: |
+          for try in 1 2 3 4; do
+            curl -sS -m 15 https://pvc.menucrafts.com/health | grep '"status":"ok"' && exit 0
+            sleep 45
+          done
+          echo "The server did not answer for three minutes"
+          exit 1
